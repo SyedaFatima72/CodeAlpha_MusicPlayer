@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player | CodeAlpha</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="music-player">
+            <div class="header">
+                <h2>🎵 Music Player</h2>
+                <p>Enjoy your favorite tracks</p>
+            </div>
+
+            <div class="album-art">
+                <img id="albumArt" src="https://picsum.photos/seed/music/300/300" alt="Album Art">
+            </div>
+
+            <div class="song-info">
+                <h3 id="songTitle">Loading...</h3>
+                <p id="artistName">Loading...</p>
+            </div>
+
+            <div class="progress-container">
+                <span id="currentTime">0:00</span>
+                <input type="range" id="progressBar" class="progress-bar" min="0" max="100" value="0">
+                <span id="duration">0:00</span>
+            </div>
+
+            <div class="controls">
+                <button class="control-btn" id="shuffleBtn" title="Shuffle">🔀</button>
+                <button class="control-btn" id="prevBtn" title="Previous">⏮</button>
+                <button class="control-btn play-btn" id="playBtn" title="Play">▶</button>
+                <button class="control-btn" id="nextBtn" title="Next">⏭</button>
+                <button class="control-btn" id="repeatBtn" title="Repeat">🔁</button>
+            </div>
+
+            <div class="volume-container">
+                <span>🔊</span>
+                <input type="range" id="volumeBar" class="volume-bar" min="0" max="100" value="70">
+            </div>
+
+            <div class="playlist">
+                <h4>Playlist</h4>
+                <ul id="playlist">
+                    <li style="text-align:center; color:rgba(255,255,255,0.3); padding:20px;">
+                        Loading songs...
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
